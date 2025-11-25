@@ -13,10 +13,11 @@ from Experiments import run_exp1, run_exp2, run_exp3, run_exp4, check_nan_values
 
 def main():
 
+    csv_path = 'https://drive.google.com/file/d/1f1uwAEeysZUJS1wgjFsyj07oJ5nMD_fs/view?usp=drive_link'
 
     # Preparação dos Dados
     print("\n>>> STEP 1: CARREGAMENTO E PREPARAÇÃO DE DADOS")
-    prepared_data = prepare_data()
+    prepared_data = prepare_data(csv_path)
 
     if prepared_data is None:
         print("ERRO: Não foi possível carregar os dados. Verifique o caminho do arquivo.")

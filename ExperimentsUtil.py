@@ -123,7 +123,6 @@ METRICS_DESCR_MAP = {
 
 
 # simulacao da API
-
 def mock_call_openai_api(user_msg, context=None, model="gpt-5.1", temperature=None, top_p=None, frequency_penalty=None, presence_penalty=None, response_as_json=True, ):
     """
     FUNÇÃO MOCK (SIMULADOR) - Versão 2.0
@@ -663,4 +662,3 @@ def analyze_errors(best_experiment_map):
         errors_df = errors_df[keep_cols]
         all_errors_df = pd.concat([all_errors_df, errors_df], ignore_index=True)
     return all_errors_df
-

@@ -12,18 +12,17 @@ MULTI_ABSTRACTION_KEY = 'multi_abstraction'
 LONG_LIST_KEY = 'long_list'
 
 # some utility functions
-def load_csv_from_google_drive() -> pd.DataFrame:
+def load_csv_from_google_drive(csv_path) -> pd.DataFrame:
   """
-  Loads a CSV file from Google Drive into a pandas DataFrame using the document ID.
+  Loads a CSV file from Google Drive into a pandas DataFrame using the csv_path.
   Args:
-      document_id: The unique ID of the Google Drive document.
+      csv_path: The link of a Google Drive document.
   Returns:
       A pandas DataFrame containing the CSV data.
   """
 
-  download_url = 'https://drive.google.com/file/d/1f1uwAEeysZUJS1wgjFsyj07oJ5nMD_fs/view?usp=drive_link'
-  print(f"Downloading CSV from Google Drive: {download_url}")
-  df = pd.read_csv(download_url)
+  print(f"Downloading CSV from Google Drive: {csv_path}")
+  df = pd.read_csv(csv_path)
   return df
 
 def save_dfs_map_as_csv(df_map, output_dir):
